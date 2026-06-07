@@ -1,0 +1,8 @@
+EN: This is the time.
+DE: dies ist der Zeit
+
+EN: Could you come over.
+DE: könnte du kommen über
+
+EN: Think about these people.
+DE: denken über diese Leute
